@@ -4,6 +4,7 @@ import Menu from './components/Menu';  // Importando o componente Menu
 import Home from './pages/Home';  // Página Home
 import Sobre from './pages/Sobre';  // Página Sobre
 import Contato from './pages/Contato';  // Página Contato
+import NotFound from './pages/NotFound';
 
 function App() {
   return (
@@ -32,6 +33,7 @@ function App() {
             <Route path="/sobre" element={<Sobre />} />
             {/* Rota para a página Contato */}
             <Route path="/contato" element={<Contato />} />
+            <Route path='*' element={<NotFound />} />
           </Routes>
         </div>
       </div>
